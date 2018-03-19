@@ -1,3 +1,4 @@
+<code>
 ├─apps				应用目录
 │  │  common.php		公用函数
 │  │  config.php		配置文件
@@ -35,3 +36,4 @@
 │  └─ueditor			百度编辑器
 │                  
 └─vendor			第三方类库目录（Composer）
+</code>
