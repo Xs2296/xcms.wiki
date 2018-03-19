@@ -27,7 +27,7 @@
 │      
 │  
 ├─plugins			插件目录
-│  └─System			系统新
+│  └─System			系统信息
 │              
 ├─statics			静态文件资源
 │  ├─oneui			oneui框架
