@@ -1,0 +1,37 @@
+├─apps				应用目录
+│  │  common.php		公用函数
+│  │  config.php		配置文件
+│  │  database.php		数据库配置文件
+│  │  route.php			路由文件
+│  │  
+│  ├─admin			后台模块
+│  │              
+│  ├─common			公用模块
+│  │  ├─behavior		行为目录
+│  │  │      Config.php
+│  │  │      Hook.php
+│  │  │      
+│  │  ├─builder			Xbuilder构建器
+│  │  │  │  Xbuilder.php
+│  │  │  │  
+│  │  │  ├─form			表单构建器
+│  │  │  │          
+│  │  │  └─table		表格构建器
+│  │  │          
+│  │  └─controller		公共模块控制器
+│  │          Plugin.php
+│  │          
+│  └─home			前台模块
+│              
+├─core				thinkphp框架目录
+│      
+│  
+├─plugins			插件目录
+│  └─System			系统新
+│              
+├─statics			静态文件资源
+│  ├─oneui			oneui框架
+│  │			
+│  └─ueditor			百度编辑器
+│                  
+└─vendor			第三方类库目录（Composer）
